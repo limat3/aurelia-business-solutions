@@ -5,13 +5,13 @@
 
   <br /><br />
 
-  <a href="https://limat3.github.io/aurelia-business-systems/">
+  <a href="https://limat3.github.io/aurelia-business-solutions/">
     <img src="https://img.shields.io/badge/LIVE_PLATFORM-AURELIA_SOLUTIONS-38BDF8?style=for-the-badge&labelColor=0A0F1C" alt="Visit Website" />
   </a>
   <a href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv">
     <img src="https://img.shields.io/badge/JOIN_PROJECTS-WHATSAPP_CHANNEL-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0A0F1C" alt="Join WhatsApp Channel" />
   </a>
-  <a href="https://limat3.github.io/aurelia-business-systems/launchpad.html">
+  <a href="https://limat3.github.io/aurelia-business-solutions/launchpad.html">
     <img src="https://img.shields.io/badge/APPLY_NOW-COHORT_01-E5B95C?style=for-the-badge&labelColor=0A0F1C" alt="Apply for Cohort 01" />
   </a>
 </div>
@@ -30,7 +30,7 @@
 ### Flagship Proof of Execution: Automotive CRM Sample
 A representative enterprise build showcasing our team's end-to-end engineering capacity (sample demonstration data only):
 - Performance-based CRM auto-assign, WhatsApp broadcast, Meta ROI, ETBR rating, VIN stock & yard aging, integrated HRMS, and 8 PM Manager Digest
-- Watch the 2K walkthrough: [View Sample Build →](https://limat3.github.io/aurelia-business-systems/#showcase)
+- Watch the 2K walkthrough: [View Sample Build →](https://limat3.github.io/aurelia-business-solutions/#showcase)
 
 ---
 
@@ -38,10 +38,10 @@ A representative enterprise build showcasing our team's end-to-end engineering c
 
 | Stakeholder | What You Get | Action |
 | :--- | :--- | :--- |
-| **Businesses & SMEs** | Custom ERP, CRM, WhatsApp/Meta Automation, Digital/IT & Manpower Ops | [Explore OneDesk 360 →](https://limat3.github.io/aurelia-business-systems/#suites) |
+| **Businesses & SMEs** | Custom ERP, CRM, WhatsApp/Meta Automation, Digital/IT & Manpower Ops | [Explore OneDesk 360 →](https://limat3.github.io/aurelia-business-solutions/#suites) |
 | **Industry Partners** | Hiring pipelines, live capstone briefs & custom B2B software builds | [Partner via WhatsApp →](https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv) |
 | **Venture Capitalists** | Curated Demo Days, vetted student-founder deal flow & thesis-aligned intros | [Request Demo Day Invite →](https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv) |
-| **Final-Year Students** | Real-world cohort projects, mentorship & direct placement/funding pathways | [Apply for Cohort 01 →](https://limat3.github.io/aurelia-business-systems/launchpad.html) |
+| **Final-Year Students** | Real-world cohort projects, mentorship & direct placement/funding pathways | [Apply for Cohort 01 →](https://limat3.github.io/aurelia-business-solutions/launchpad.html) |
 
 ---
 
@@ -56,7 +56,7 @@ A representative enterprise build showcasing our team's end-to-end engineering c
 ---
 
 <div align="center">
-  <a href="https://limat3.github.io/aurelia-business-systems/launchpad.html">
+  <a href="https://limat3.github.io/aurelia-business-solutions/launchpad.html">
     <img src="https://img.shields.io/badge/Students-Apply_Cohort_01-0A0F1C?style=for-the-badge&color=E5B95C" alt="Apply" />
   </a>
   <a href="https://chat.whatsapp.com/DPRyXOesaZ8G7YmxkJshVv">
