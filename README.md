@@ -45,9 +45,9 @@ A representative enterprise build showcasing our team's end-to-end engineering c
 
 ---
 
-## Founder & Contact
+## Founder, AI & Team Orchestrator · Contact
 
-**Tamilselvan N** — Founder, **Aurelia Business Solutions**
+**Tamilselvan N** — Founder & AI/Team Orchestrator, **Aurelia Business Solutions**
 - **UPSC CSE Veteran** · **Business Excellence Manager in Car Dealership** · **Coimbatore, Tamil Nadu**
 - Building operational business software (**OneDesk 360** & multi-branch **Car Dealership CRM**) and **Aurelia Launchpad** (connecting final-year students with industries, mentors & VCs).
 - Email: [itamilselvannts@gmail.com](mailto:itamilselvannts@gmail.com)
