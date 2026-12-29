@@ -198,6 +198,7 @@
 
           let refId = "";
           let sent = false;
+          let reason = "";
 
           try {
             const res = await fetch("https://3idiots-studio-crm.vercel.app/api/launchpad/apply", {
@@ -206,7 +207,9 @@
               body: JSON.stringify(payload),
             });
             sent = res.ok;
-            if (sent) refId = (await res.json().catch(() => ({}))).id || "";
+            const reply = await res.json().catch(() => ({}));
+            if (sent) refId = reply.id || "";
+            else reason = reply.error || "";
           } catch (_) {
             // sent stays false: the applicant is asked to email it instead
           }
@@ -226,7 +229,7 @@
           submitBtn.textContent = "Submit application";
 
           if (!sent) {
-            showError("Your application was not sent. ");
+            showError("Your application was not sent. " + (reason ? reason + ". " : ""));
             const link = document.createElement("a");
             link.href = "mailto:itamilselvannts@gmail.com?subject=" + encodeURIComponent("Launchpad Cohort 01: " + payload.fullName) + "&body=" + encodeURIComponent(lastSummary);
             link.textContent = "Email it to us instead";
