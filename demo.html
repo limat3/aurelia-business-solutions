@@ -12,173 +12,188 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
-    <header class="nav">
-      <div class="in">
-        <a class="brand" href="./"><img src="./assets/mark.svg" width="40" height="40" alt="" /><span>Aurelia Business Solutions</span></a>
-        <nav aria-label="Main">
-          <a href="./#products">Products</a>
-          <a href="./#how">How I work</a>
-          <a href="./services.html">Services</a>
-        </nav>
-        <a class="link" href="./">Home</a>
-      </div>
-    </header>
-    <main id="main">
-      <section style="padding-bottom:48px">
-        <div class="in narrow">
-          <h1>Book a free call</h1>
-          <p class="lede">30 minutes on Google Meet with Tamilselvan N. Monday to Saturday, 10:00 AM to 6:30 PM IST.</p>
-        </div>
-      </section>
-      <section class="light" style="padding-top:48px">
-        <div class="in narrow">
-          <div id="step-1" class="panel">
-            <form id="meet-form" novalidate>
-              <h2>What would you like to discuss?</h2>
-              <div id="error-1" role="alert" class="error hidden"></div>
-              <div class="fields">
-
-        <div class="full">
-          <label for="topic">Meeting Topic / Service *</label>
-          <select id="topic" name="topic">
-            <optgroup label="Business Solutions &amp; Software">
-              <option value="Car Dealership CRM (OneDesk 360)">Car Dealership CRM (OneDesk 360 — Leads to Service)</option>
-              <option value="Website Building">Website Building &amp; Lead Funnels</option>
-            </optgroup>
-            <optgroup label="Corporate · Domain Expertise">
-              <option value="Marketing (In-House &amp; Outsourcing)">Marketing — In-House Setup &amp; Managed Outsourcing</option>
-              <option value="Influencer Marketing">Influencer Marketing</option>
-              <option value="SEO &amp; SEM">SEO &amp; SEM (Search &amp; Paid Ads)</option>
-              <option value="Content Creation &amp; Reels Making">Content Creation &amp; Reels Making</option>
-              <option value="Manpower Hiring">Manpower Hiring (In-House / Outsourced)</option>
-              <option value="Event Management">Event Management &amp; Brand Activations</option>
-              <option value="Multiple Corporate Services">Multiple Corporate Services / Custom Retainer</option>
-            </optgroup>
-            <optgroup label="Talent &amp; Venture Ecosystem">
-              <option value="Aurelia Launchpad — Final-Year Students">Aurelia Launchpad — Final-Year Students</option>
-              <option value="Aurelia Launchpad — Industry / VC Partner">Aurelia Launchpad — Industry / VC Partner</option>
-            </optgroup>
-            <optgroup label="Other">
-              <option value="General Partnership / Inquiry">General Partnership / Inquiry</option>
-            </optgroup>
-          </select>
-        </div>
-
-        <div>
-          <label for="fullName">Your Name *</label>
-          <input id="fullName" name="fullName" type="text" required placeholder="e.g. Rajesh Kumar" />
-        </div>
-        <div>
-          <label for="company">Company / Dealership / College *</label>
-          <input id="company" name="company" type="text" required placeholder="e.g. Apex Motors / Startup / College" />
-        </div>
-        <div>
-          <label for="email">Email Address (for Meet Invite) *</label>
-          <input id="email" name="email" type="email" required placeholder="you@company.com" />
-        </div>
-        <div>
-          <label for="phone">Phone / WhatsApp Number *</label>
-          <input id="phone" name="phone" type="tel" required placeholder="+91 98765 43210" />
-        </div>
-        <div>
-          <label for="city">City *</label>
-          <input id="city" name="city" type="text" required placeholder="e.g. Coimbatore" />
-        </div>
-        <div>
-          <label for="engagementModel">Preferred Model (Optional)</label>
-          <select id="engagementModel" name="engagementModel">
-            <option value="Not sure yet — discuss on call">Not sure yet — discuss on call</option>
-            <option value="Managed Outsourcing / Retainer">Managed Outsourcing / Retainer</option>
-            <option value="Dedicated In-House Setup">Dedicated In-House Team Setup</option>
-            <option value="Software / Product Demo">Software / Product Demo</option>
-            <option value="Project-Based Engagement">Project-Based Engagement</option>
-            <option value="Student / Mentor / VC Collaboration">Student / Mentor / VC Collaboration</option>
-          </select>
-        </div>
-        <div>
-          <label for="demoDate">Preferred Date (Mon–Sat) *</label>
-          <input id="demoDate" name="demoDate" type="date" required />
-        </div>
-        <div>
-          <label for="demoSlot">Preferred 30-Min Slot (IST) *</label>
-          <select id="demoSlot" name="demoSlot">
-            <option value="10:00">10:00 AM – 10:30 AM IST</option>
-            <option value="10:30">10:30 AM – 11:00 AM IST</option>
-            <option value="11:00">11:00 AM – 11:30 AM IST</option>
-            <option value="11:30">11:30 AM – 12:00 PM IST</option>
-            <option value="12:00">12:00 PM – 12:30 PM IST</option>
-            <option value="14:00">02:00 PM – 02:30 PM IST</option>
-            <option value="14:30">02:30 PM – 03:00 PM IST</option>
-            <option value="15:00">03:00 PM – 03:30 PM IST</option>
-            <option value="15:30">03:30 PM – 04:00 PM IST</option>
-            <option value="16:00">04:00 PM – 04:30 PM IST</option>
-            <option value="16:30">04:30 PM – 05:00 PM IST</option>
-            <option value="17:00">05:00 PM – 05:30 PM IST</option>
-            <option value="17:30">05:30 PM – 06:00 PM IST</option>
-            <option value="18:00">06:00 PM – 06:30 PM IST</option>
-          </select>
-        </div>
-      </div>
-
-      <div>
-        <label for="notes">Goals / Brief Notes (Optional)</label>
-        <textarea id="notes" name="notes" rows="2" placeholder="Branch count, roles to hire, campaign goals, or questions for the call..."></textarea>
-      </div>
-              <button type="submit" class="btn">Prepare my invite</button>
-              <p class="note" style="margin-top:14px">Next, you send the invite from your own Google Calendar or by email.</p>
-            </form>
+    <div class="site-shell">
+      <a class="skip" href="#main">Skip to content</a>
+      <header class="nav">
+        <div class="grid">
+          <div class="nav-bar">
+            <a class="brand" href="./">
+              <img src="./assets/mark.svg" width="36" height="36" alt="" />
+              <span>Aurelia Business Solutions</span>
+            </a>
+            <nav aria-label="Main">
+              <a href="./#products">Products</a>
+              <a href="./#how">How I work</a>
+              <a href="./services.html">Services</a>
+            </nav>
+            <a class="link" href="./">Home</a>
           </div>
-          <div id="step-2" class="panel hidden">
-            <h2>One step left: send the invite</h2>
-            <div id="booking-summary" class="summary"></div>
-            <ol class="howto">
-              <li>Open Google Calendar with the button below.</li>
-              <li>Choose “Add Google Meet video conferencing” if it isn't added already.</li>
-              <li>Press Save, then Send. We both get the Meet link.</li>
-            </ol>
-            <div id="gcal-embed-wrap" class="hidden"><iframe id="gcal-embed" title="Google Calendar booking" width="100%" height="620" style="border:0"></iframe></div>
-            <div class="acts">
-              <a id="gcal-template-link" class="btn" href="#" target="_blank" rel="noopener">Open Google Calendar</a>
-              <a id="mailto-confirm-link" class="link" href="#">Email the details instead</a>
-              <button id="edit-details-btn" class="link" type="button">Edit details</button>
+        </div>
+      </header>
+
+      <main id="main">
+        <section style="padding-bottom:48px">
+          <div class="grid">
+            <div class="span-text">
+              <h1>Book a <em class="accent-word">free</em> call</h1>
+              <p class="lede">30 minutes on Google Meet with Tamilselvan N. Monday to Saturday, 10:00 AM to 6:30 PM IST.</p>
             </div>
-            <p class="note" style="margin-top:16px">The invite goes to itamilselvannts@gmail.com.</p>
+          </div>
+        </section>
+
+        <section class="light" style="padding-top:48px">
+          <div class="grid">
+            <div id="step-1" class="panel">
+              <form id="meet-form" novalidate>
+                <h2>What would you like to discuss?</h2>
+                <div id="error-1" role="alert" class="error hidden"></div>
+                <div class="fields">
+                  <div class="full">
+                    <label for="topic">Meeting Topic / Service *</label>
+                    <select id="topic" name="topic">
+                      <optgroup label="Business Solutions &amp; Software">
+                        <option value="Car Dealership CRM (OneDesk 360)">Car Dealership CRM (OneDesk 360 — Leads to Service)</option>
+                        <option value="Website Building">Website Building &amp; Lead Funnels</option>
+                      </optgroup>
+                      <optgroup label="Corporate · Domain Expertise">
+                        <option value="Marketing (In-House &amp; Outsourcing)">Marketing — In-House Setup &amp; Managed Outsourcing</option>
+                        <option value="Influencer Marketing">Influencer Marketing</option>
+                        <option value="SEO &amp; SEM">SEO &amp; SEM (Search &amp; Paid Ads)</option>
+                        <option value="Content Creation &amp; Reels Making">Content Creation &amp; Reels Making</option>
+                        <option value="Manpower Hiring">Manpower Hiring (In-House / Outsourced)</option>
+                        <option value="Event Management">Event Management &amp; Brand Activations</option>
+                        <option value="Multiple Corporate Services">Multiple Corporate Services / Custom Retainer</option>
+                      </optgroup>
+                      <optgroup label="Talent &amp; Venture Ecosystem">
+                        <option value="Aurelia Launchpad — Final-Year Students">Aurelia Launchpad — Final-Year Students</option>
+                        <option value="Aurelia Launchpad — Industry / VC Partner">Aurelia Launchpad — Industry / VC Partner</option>
+                      </optgroup>
+                      <optgroup label="Other">
+                        <option value="General Partnership / Inquiry">General Partnership / Inquiry</option>
+                      </optgroup>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="fullName">Your Name *</label>
+                    <input id="fullName" name="fullName" type="text" required placeholder="e.g. Rajesh Kumar" />
+                  </div>
+                  <div>
+                    <label for="company">Company / Dealership / College *</label>
+                    <input id="company" name="company" type="text" required placeholder="e.g. Apex Motors / Startup / College" />
+                  </div>
+                  <div>
+                    <label for="email">Email Address (for Meet Invite) *</label>
+                    <input id="email" name="email" type="email" required placeholder="you@company.com" />
+                  </div>
+                  <div>
+                    <label for="phone">Phone / WhatsApp Number *</label>
+                    <input id="phone" name="phone" type="tel" required placeholder="+91 98765 43210" />
+                  </div>
+                  <div>
+                    <label for="city">City *</label>
+                    <input id="city" name="city" type="text" required placeholder="e.g. Coimbatore" />
+                  </div>
+                  <div>
+                    <label for="engagementModel">Preferred Model (Optional)</label>
+                    <select id="engagementModel" name="engagementModel">
+                      <option value="Not sure yet — discuss on call">Not sure yet — discuss on call</option>
+                      <option value="Managed Outsourcing / Retainer">Managed Outsourcing / Retainer</option>
+                      <option value="Dedicated In-House Setup">Dedicated In-House Team Setup</option>
+                      <option value="Software / Product Demo">Software / Product Demo</option>
+                      <option value="Project-Based Engagement">Project-Based Engagement</option>
+                      <option value="Student / Mentor / VC Collaboration">Student / Mentor / VC Collaboration</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="demoDate">Preferred Date (Mon–Sat) *</label>
+                    <input id="demoDate" name="demoDate" type="date" required />
+                  </div>
+                  <div>
+                    <label for="demoSlot">Preferred 30-Min Slot (IST) *</label>
+                    <select id="demoSlot" name="demoSlot">
+                      <option value="10:00">10:00 AM – 10:30 AM IST</option>
+                      <option value="10:30">10:30 AM – 11:00 AM IST</option>
+                      <option value="11:00">11:00 AM – 11:30 AM IST</option>
+                      <option value="11:30">11:30 AM – 12:00 PM IST</option>
+                      <option value="12:00">12:00 PM – 12:30 PM IST</option>
+                      <option value="14:00">02:00 PM – 02:30 PM IST</option>
+                      <option value="14:30">02:30 PM – 03:00 PM IST</option>
+                      <option value="15:00">03:00 PM – 03:30 PM IST</option>
+                      <option value="15:30">03:30 PM – 04:00 PM IST</option>
+                      <option value="16:00">04:00 PM – 04:30 PM IST</option>
+                      <option value="16:30">04:30 PM – 05:00 PM IST</option>
+                      <option value="17:00">05:00 PM – 05:30 PM IST</option>
+                      <option value="17:30">05:30 PM – 06:00 PM IST</option>
+                      <option value="18:00">06:00 PM – 06:30 PM IST</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="notes">Goals / Brief Notes (Optional)</label>
+                  <textarea id="notes" name="notes" rows="2" placeholder="Branch count, roles to hire, campaign goals, or questions for the call..."></textarea>
+                </div>
+                <button id="prepare-btn" type="submit" class="btn">Prepare my invite <span class="arrow" aria-hidden="true">→</span></button>
+                <p class="note" style="margin-top:16px">Next, you send the invite from your own Google Calendar or by email.</p>
+              </form>
+            </div>
+
+            <div id="step-2" class="panel hidden">
+              <h2>One step left: send the invite</h2>
+              <div id="booking-summary" class="summary"></div>
+              <ol class="howto">
+                <li>Open Google Calendar with the button below.</li>
+                <li>Choose “Add Google Meet video conferencing” if it isn't added already.</li>
+                <li>Press Save, then Send. We both get the Meet link.</li>
+              </ol>
+              <div id="gcal-embed-wrap" class="hidden"><iframe id="gcal-embed" title="Google Calendar booking" width="100%" height="620" style="border:0"></iframe></div>
+              <div class="acts">
+                <a id="gcal-template-link" class="btn" href="#" target="_blank" rel="noopener">Open Google Calendar <span class="arrow" aria-hidden="true">→</span></a>
+                <a id="mailto-confirm-link" class="link" href="#">Email the details instead</a>
+                <button id="edit-details-btn" class="link" type="button">Edit details</button>
+              </div>
+              <p class="note" style="margin-top:16px">The invite goes to itamilselvannts@gmail.com.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="grid">
+          <div class="foot-row">
+            <span>© 2026 Aurelia Business Solutions, Coimbatore</span>
+            <nav aria-label="Footer">
+              <a href="./services.html">Services</a>
+              <a href="./launchpad.html">Launchpad</a>
+              <a href="https://www.youtube.com/@TamilselvanNagamalai">YouTube</a>
+              <a href="https://github.com/limat3">GitHub</a>
+              <a href="mailto:itamilselvannts@gmail.com">Email</a>
+            </nav>
           </div>
         </div>
-      </section>
-    </main>
-    <footer>
-      <div class="in">
-        <span>© 2026 Aurelia Business Solutions, Coimbatore</span>
-        <nav aria-label="Footer">
-          <a href="./services.html">Services</a>
-          <a href="./launchpad.html">Launchpad</a>
-          <a href="https://github.com/limat3">GitHub</a>
-          <a href="mailto:itamilselvannts@gmail.com">Email</a>
-        </nav>
-      </div>
-    </footer>
+      </footer>
+    </div>
+
+    <script src="./site.js"></script>
     <script>
       (function () {
-        // Optional: Paste your Google Calendar Appointment Schedule URL here to embed directly
         const GOOGLE_CALENDAR_BOOKING_URL = "";
         const HOST_EMAIL = "itamilselvannts@gmail.com";
 
         const step1 = document.getElementById("step-1");
         const step2 = document.getElementById("step-2");
         const form = document.getElementById("meet-form");
+        const prepareBtn = document.getElementById("prepare-btn");
         const error1 = document.getElementById("error-1");
         const topicSelect = document.getElementById("topic");
 
-        // Auto-select topic from URL query (?topic=corporate | dealership | launchpad)
         const params = new URLSearchParams(window.location.search);
         const tParam = (params.get("topic") || "").toLowerCase();
         if (tParam === "corporate") topicSelect.value = "Multiple Corporate Services";
         else if (tParam === "launchpad") topicSelect.value = "Aurelia Launchpad — Final-Year Students";
         else if (tParam === "dealership") topicSelect.value = "Car Dealership CRM (OneDesk 360)";
 
-        // Default date to tomorrow (skip Sunday)
         const dateInput = document.getElementById("demoDate");
         const d = new Date();
         d.setDate(d.getDate() + 1);
@@ -191,9 +206,28 @@
           step2.classList.toggle("hidden", num !== 2);
         }
 
+        function setBtnState(state, label) {
+          prepareBtn.classList.remove("is-loading", "is-success", "is-error");
+          prepareBtn.disabled = state === "loading";
+          if (state === "loading") {
+            prepareBtn.classList.add("is-loading");
+            prepareBtn.innerHTML = '<span class="btn-spin" aria-hidden="true"></span><span>Preparing invite...</span>';
+          } else if (state === "error") {
+            prepareBtn.classList.add("is-error");
+            prepareBtn.innerHTML = (label || "Check required fields") + ' <span class="arrow" aria-hidden="true">→</span>';
+          } else if (state === "success") {
+            prepareBtn.classList.add("is-success");
+            prepareBtn.textContent = "✓ Invite ready";
+          } else {
+            prepareBtn.innerHTML = 'Prepare my invite <span class="arrow" aria-hidden="true">→</span>';
+          }
+        }
+
         function showErr(msg) {
           error1.textContent = msg;
           error1.classList.remove("hidden");
+          setBtnState("error", "Fix fields above");
+          error1.scrollIntoView({ behavior: "smooth", block: "center" });
         }
 
         function toGoogleUtcStamp(dateStr, hhmm) {
@@ -206,7 +240,10 @@
           return fmt(start) + "/" + fmt(end);
         }
 
-        document.getElementById("edit-details-btn").addEventListener("click", () => showStep(1));
+        document.getElementById("edit-details-btn").addEventListener("click", () => {
+          setBtnState("idle");
+          showStep(1);
+        });
 
         form.addEventListener("submit", function (e) {
           e.preventDefault();
@@ -233,6 +270,8 @@
           if (!data.demoDate) return showErr("Please pick a preferred date.");
           const chosenDay = new Date(data.demoDate + "T00:00:00").getDay();
           if (chosenDay === 0) return showErr("Meetings run Monday to Saturday — please choose another date.");
+
+          setBtnState("loading");
 
           const summaryText =
             "Topic: " + data.topic + "\n" +
@@ -275,7 +314,10 @@
             document.getElementById("gcal-embed-wrap").classList.remove("hidden");
           }
 
-          showStep(2);
+          setTimeout(() => {
+            setBtnState("success");
+            showStep(2);
+          }, 180);
         });
       })();
     </script>
