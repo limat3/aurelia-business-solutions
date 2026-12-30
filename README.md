@@ -23,7 +23,7 @@ Digital and real-world solutions for your business. Software built with AI agent
 ## Contact
 
 **Tamilselvan N**, Agentic Product Builder and founder, Coimbatore, Tamil Nadu
-[itamilselvannts@gmail.com](mailto:itamilselvannts@gmail.com)
+[itamilselvannts@gmail.com](mailto:itamilselvannts@gmail.com) · [WhatsApp +91 8489893397](https://wa.me/918489893397)
 
 ## About this site
 

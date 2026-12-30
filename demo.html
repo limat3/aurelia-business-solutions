@@ -150,10 +150,11 @@
               <div id="gcal-embed-wrap" class="hidden"><iframe id="gcal-embed" title="Google Calendar booking" width="100%" height="620" style="border:0"></iframe></div>
               <div class="acts">
                 <a id="gcal-template-link" class="btn" href="#" target="_blank" rel="noopener">Open Google Calendar <span class="arrow" aria-hidden="true">→</span></a>
+                <a id="wa-confirm-link" class="link" href="https://wa.me/918489893397" target="_blank" rel="noopener">WhatsApp +91 8489893397 <span class="arrow" aria-hidden="true">→</span></a>
                 <a id="mailto-confirm-link" class="link" href="#">Email the details instead</a>
                 <button id="edit-details-btn" class="link" type="button">Edit details</button>
               </div>
-              <p class="note" style="margin-top:16px">The invite goes to itamilselvannts@gmail.com.</p>
+              <p class="note" style="margin-top:16px">The invite goes to itamilselvannts@gmail.com · Direct WhatsApp: +91 8489893397.</p>
             </div>
           </div>
         </section>
@@ -166,6 +167,7 @@
             <nav aria-label="Footer">
               <a href="./services.html">Services</a>
               <a href="./launchpad.html">Launchpad</a>
+              <a href="https://wa.me/918489893397?text=Hi%20Tamilselvan%2C%20I%27d%20like%20to%20connect%20about%20Aurelia%20Business%20Solutions." target="_blank" rel="noopener">WhatsApp (+91 8489893397)</a>
               <a href="https://www.youtube.com/@TamilselvanNagamalai">YouTube</a>
               <a href="https://github.com/limat3">GitHub</a>
               <a href="mailto:itamilselvannts@gmail.com">Email</a>
@@ -308,6 +310,11 @@
             "?subject=" + encodeURIComponent("Google Meet Request — " + data.topic + " (" + data.company + ")") +
             "&body=" + encodeURIComponent(inviteDetails + "\n\nPlease confirm the Google Meet link.");
           document.getElementById("mailto-confirm-link").href = mailtoUrl;
+
+          const waUrl =
+            "https://wa.me/918489893397?text=" +
+            encodeURIComponent("Hi Tamilselvan, here are my call details:\n\n" + summaryText);
+          document.getElementById("wa-confirm-link").href = waUrl;
 
           if (GOOGLE_CALENDAR_BOOKING_URL) {
             document.getElementById("gcal-embed").src = GOOGLE_CALENDAR_BOOKING_URL;
